@@ -1,5 +1,6 @@
 # **MISW4103 - Wiki**
-### Bienvenido a la wiki del proyecto de automatización de pruebas de la aplicación GHOST-TSDC.
+
+Bienvenido a la wiki del proyecto de automatización de pruebas de la aplicación GHOST-TSDC.
 
 ## **Contenido:**
 
