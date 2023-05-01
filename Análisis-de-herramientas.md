@@ -1,5 +1,3 @@
-## Análisis de herramientas
-
 La siguiente tabla presenta un análisis de las herramientas **Monkey-cypress** y **RIPuppet**.
 
 | **Herramienta** 	| **Pros** 	| **Contras** 	|
