@@ -11,6 +11,6 @@ Bienvenido a la wiki del proyecto de automatización de pruebas de la aplicació
 > ### [Análisis de herramientas](Análisis-de-herramientas)
 
 ### **Semana 6**
-> ### [Análisis de herramientas](Análisis-de-herramientas)
+> ### [Análisis de herramientas](Analisis-de-Herramientas-Semana-6)
 
 
