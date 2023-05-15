@@ -10,4 +10,7 @@ Bienvenido a la wiki del proyecto de automatización de pruebas de la aplicació
 > ### [Reporte de resultados](Reporte-de-resultados)
 > ### [Análisis de herramientas](Análisis-de-herramientas)
 
+### **Semana 6**
+> ### [Análisis de herramientas](Análisis-de-herramientas)
+
 
