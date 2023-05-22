@@ -1,6 +1,6 @@
-- Integracion de las estrategias en los escenarios de pruebas
+### Integración de las estrategias en los escenarios de pruebas
 
-| Escenario        | Generacion a-priori | Generacion Pesudoaleatoria | Generacion aleatoria |
+| Escenario        | Generación a-priori | Generación Pseudoaleatoria | Generación aleatoria |
 | --------------- | -------- | -------- | -------- |
 |1. Ingresar Random email & password|x|x|x|
 |2. Ingresar Valid email & Random password|x|x|x|
