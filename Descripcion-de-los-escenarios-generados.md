@@ -40,11 +40,9 @@ En esta ocasion se ejecutara Ghost 3.41.1 instalado en el localhost para tener a
  5. Ahora ingrese a la subcarpeta deseada con `cd subcarpeta` y liste los screenshots contenidos con `ls`o `dir` segun el sistema utilizado (Windows, Linux, MacOS).
 
 
-A continuacion se relacionan los escenarios para los cuales se generaron datos por tres diferentes estrategias. La relacion de escenario->estrategia se encuentra en:
-
-
-
 # Listado de escenarios
+
+A continuacion se relacionan los escenarios para los cuales se generaron datos por tres diferentes estrategias. La relacion de escenario->estrategia se encuentra en:
 
 1. Ingresar Random email & password
 2. Ingresar Valid email & Random password
