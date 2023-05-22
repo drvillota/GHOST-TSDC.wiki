@@ -14,6 +14,6 @@ Bienvenido a la wiki del proyecto de automatización de pruebas de la aplicació
 > ### [Análisis de herramientas](Analisis-de-Herramientas-Semana-6)
 
 ### **Semana 7**  
-> ### [Descripcion de los escenarios generados](Descripcion-de-los-escenarios-generados)
-> ### [Integracion de las estrategias en los escenarios de pruebas](Integracion-de-las-estrategias-en-los-escenarios-de-pruebas)
+> ### [Descripción de los escenarios generados e instrucciones de instalación y ejecución](Descripcion-de-los-escenarios-generados)
+> ### [Integración de las estrategias en los escenarios de pruebas](Integracion-de-las-estrategias-en-los-escenarios-de-pruebas)
 > ### [Descripcion de las estrategias usadas](Descripci%C3%B3n-de-las-estrategias-usadas)
