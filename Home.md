@@ -13,4 +13,6 @@ Bienvenido a la wiki del proyecto de automatización de pruebas de la aplicació
 ### **Semana 6**
 > ### [Análisis de herramientas](Analisis-de-Herramientas-Semana-6)
 
-
+### **Semana 6**
+> ### [Descripcion de los escenarios generados](Analisis-de-Herramientas-Semana-6)
+> ### [Descripcion de las estrategias de generacion de datos utilizadas](Analisis-de-Herramientas-Semana-6)
