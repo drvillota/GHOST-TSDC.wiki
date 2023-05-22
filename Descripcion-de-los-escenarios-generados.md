@@ -42,7 +42,7 @@ En esta ocasion se ejecutara Ghost 3.41.1 instalado en el localhost para tener a
 
 # Listado de escenarios
 
-A continuacion se relacionan los escenarios para los cuales se generaron datos por tres diferentes estrategias. La relacion de escenario->estrategia se encuentra en:
+A continuacion se relacionan los escenarios para los cuales se generaron datos por tres diferentes estrategias. La relacion de escenario->estrategia se encuentra en: [Integración de las estrategias en los escenarios de pruebas](Integracion-de-las-estrategias-en-los-escenarios-de-pruebas)
 
 1. Ingresar Random email & password
 2. Ingresar Valid email & Random password
