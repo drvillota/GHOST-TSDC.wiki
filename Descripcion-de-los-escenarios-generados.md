@@ -2,9 +2,10 @@
 En esta ocasion se ejecutara Ghost 3.41.1 instalado en el localhost para tener a facilidad de reiniciarlo en caso de que haya un bloqueo por defecto del numero de logins en una hora (100 veces en una hora). Verifique la ejecucion de Ghost antes de realizar las pruebas.
 
 ### 0. Preparacion del Ghost
- 1. Instale Ghost como contenedor docker version 3.41.1 por ejemplo en el entorno linux: `sudo docker create --name mi-ghost -p 2368:2368 ghost:3.41.1`
+ 1. Instale Ghost como contenedor docker version 3.41.1 por ejemplo en el entorno linux: `sudo docker create --name mi-ghost -p 2368:2368 ghost:3.41.1`. (En algunas pruebas tendremos el servidor `test.denkitronik.com:2368` que tambien esta disponible.)
  2. Abra el navegador y confirme la creacion de un nuevo usuario con los siguientes datos **email**: `lasherone@hotmail.com` **password**: `Pruebas12345`
-
+ 3. En algunas pruebas como las de Staff se requiere que configure en Ghost un servidor fake smtp preferiblemente.
+ 
 ### 1. Instalacion de las herramientas de prueba y del proxy CORS
  1. Clone este repositorio con `git clone https://github.com/drvillota/GHOST-TSDC.git`.
  2. Ingrese a la carpeta clonada: `cd GHOST-TSDC`.
