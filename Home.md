@@ -15,4 +15,4 @@ Bienvenido a la wiki del proyecto de automatización de pruebas de la aplicació
 
 ### **Semana 7**
 > ### [Descripcion de los escenarios generados](Descripcion-de-los-escenarios-generados)
-> ### [Integracion de las estrategias en los escenarios de pruebas](DIntegracion-de-las-estrategias-en-los-escenarios-de-pruebas)
+> ### [Integracion de las estrategias en los escenarios de pruebas](Integracion-de-las-estrategias-en-los-escenarios-de-pruebas)
