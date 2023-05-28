@@ -25,4 +25,4 @@ Bienvenido a la wiki del proyecto de automatización de pruebas de la aplicació
 > ### [Inventario de pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/ah_salazar_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BB27F7CE9-5E67-4CAC-86AF-E0F308EB7F46%7D&file=inventario-pruebas-exploratorias.xlsx&action=default&mobileredirect=true)
 > ### [Padlet retrospectiva DAKI](https://padlet.com/ahsalazar/retrospectiva-daki-louenzj1emp3ra1z)
 
-Tambien puede revisar el inventario de pruebas exploratorias en esta wiki: [Inventario de pruebas exploratorias](Escenarios-de-pruebas-ejecutadas.md)
+Tambien puede revisar el inventario de pruebas exploratorias en esta wiki: [Inventario de pruebas exploratorias](Escenarios-de-pruebas-ejecutadas)
